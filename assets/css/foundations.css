@@ -1,0 +1,113 @@
+/* Shared foundations: tokens, typography, and layout. */
+
+/* Type scale and font stacks. */
+@theme {
+  /* t-sm/text-xs keep their sizes; looser line-height for readable small text. */
+  -- -height: 1.5;
+  --text-xs--line-height: 1.5;
+
+  --font-sans: "Stack Sans Text", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+/* Project neutral scale. Use `tone-*`, not Tailwind's gray/zinc/slate/neutral/stone.
+ * To switch palette, replace `slate` below and rebuild. */
+@theme {
+  --color-tone-50:  var(--color-slate-50);
+  --color-tone-100: var(--color-slate-100);
+  --color-tone-200: var(--color-slate-200);
+  --color-tone-300: var(--color-slate-300);
+  --color-tone-400: var(--color-slate-400);
+  --color-tone-500: var(--color-slate-500);
+  --color-tone-600: var(--color-slate-600);
+  --color-tone-700: var(--color-slate-700);
+  --color-tone-800: var(--color-slate-800);
+  --color-tone-900: var(--color-slate-900);
+  --color-tone-950: var(--color-slate-950);
+}
+
+/* Semantic text colors for light and dark surfaces. */
+@utility color-primary {
+  color: var(--color-blue-700);
+}
+
+@utility color-positive {
+  color: var(--color-emerald-700);
+}
+
+@utility color-negative {
+  color: var(--color-red-700);
+}
+
+@utility color-warning {
+  color: var(--color-amber-700);
+}
+
+@utility color-strong {
+  color: var(--color-tone-800);
+}
+
+@utility color-default {
+  color: var(--color-tone-600);
+}
+
+@utility color-muted {
+  color: var(--color-tone-500);
+}
+
+@utility color-invert-strong {
+  color: var(--color-white);
+}
+
+@utility color-invert-default {
+  color: var(--color-tone-300);
+}
+
+@utility color-invert-muted {
+  color: var(--color-tone-400);
+}
+
+.container {
+  @apply mx-auto max-w-6xl px-5 lg:px-0;
+}
+
+.border-overlay {
+  outline: 1px solid rgba(0,0,0,.05);
+  outline-offset: -1px;
+}
+
+.section {
+  @apply py-15 sm:py-20;
+} 
+
+/* Shared heading and display typography. */
+h1,
+h2,
+h3 {
+  font-family: "Stack Sans Notch", "Inter", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -3%;
+}
+
+.font-display {
+  font-family: "Stack Sans Notch", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Layout helpers used by existing templates. Utilities so responsive variants (e.g. lg:hidden) can override. */
+@utility flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@utility inline-flex-center {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@utility flex-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

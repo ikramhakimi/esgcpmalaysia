@@ -1,0 +1,48 @@
+{
+  "image": "logos-sprite.webp",
+  "pixelRatio": 3,
+  "imageSize": {
+    "width": 2160,
+    "height": 1728
+  },
+  "backgroundSize": {
+    "width": 720,
+    "height": 576
+  },
+  "cellSize": {
+    "width": 144,
+    "height": 96
+  },
+  "backgroundPositions": {
+    "university-of-nottingham": "0px 0px",
+    "mycrest": "-144px 0px",
+    "cidb-malaysia": "-288px 0px",
+    "hkira": "-432px 0px",
+    "certified-esg-strategists": "-576px 0px",
+    "hong-kong-chartered-governance-institute": "0px -96px",
+    "our-hong-kong-foundation": "-144px -96px",
+    "green-council": "-288px -96px",
+    "hkicpa": "-432px -96px",
+    "hong-kong-association-of-financial-advisors": "-576px -96px",
+    "cpa-australia": "0px -192px",
+    "astri": "-144px -192px",
+    "institute-of-compliance-officers": "-288px -192px",
+    "gba-carbon-neutrality-association": "-432px -192px",
+    "esg-academy": "-576px -192px",
+    "fhki": "0px -288px",
+    "lingnan-university": "-144px -288px",
+    "hkgbc": "-288px -288px",
+    "association-of-family-offices-in-asia": "-432px -288px",
+    "pieaa": "-576px -288px",
+    "grant-thornton": "0px -384px",
+    "ey": "-144px -384px",
+    "hkcmp": "-288px -384px",
+    "chartered-accountants-australia-and-new-zealand": "-432px -384px",
+    "crecchki": "-576px -384px",
+    "tech-on-fire": "0px -480px",
+    "bdo": "-144px -480px",
+    "gba-hong-kong-women-entrepreneurs-association": "-288px -480px",
+    "hkined": "-432px -480px",
+    "ifphk": "-576px -480px"
+  }
+}

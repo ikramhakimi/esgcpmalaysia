@@ -1,0 +1,17 @@
+{
+  "name": "esgcp-malaysia",
+  "private": true,
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./assets/css/app.css -o ./assets/build/app.css --minify",
+    "export:static": "php ./scripts/export-static.php",
+    "watch:css": "npx @tailwindcss/cli -i ./assets/css/app.css -o ./assets/build/app.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.4",
+    "tailwindcss": "^4.2.4"
+  },
+  "dependencies": {
+    "@solar-icons/static": "^2.7.0",
+    "remixicon": "^4.9.1"
+  }
+}

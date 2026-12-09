@@ -1,0 +1,19 @@
+/* Shared CSS entry point for the website and design reference.
+ * Keep responsive and interaction rules beside the component they belong to.
+ * Existing cascade layers are preserved; utility overrides remain available.
+ */
+
+/* 1. Tailwind imports and source scanning */
+
+@import "tailwindcss" source(none);
+@import "./foundations.css";
+@import "./components/button.css";
+@import "./components/link.css";
+@import "./components/forms.css";
+@import "./components/marquee.css";
+
+@source "../../index.php";
+@source "../../layout.php";
+@source "../../assets/js";
+@source "../../includes";
+@source "../../views";
