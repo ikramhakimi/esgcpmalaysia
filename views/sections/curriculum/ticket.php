@@ -2,6 +2,35 @@
 
 $ticket_programme = seed('curriculum.programme', []);
 $ticket_event     = seed('curriculum.event', []);
+$video_id         = 'um33ftTbSoA';
+$video_url        = 'https://www.youtube.com/watch?v=' . $video_id;
+$play_button      = [
+  'label'         => 'Play ESGCP Introduction',
+  'href'          => $video_url,
+  'class'         => 'ticket-video-play relative',
+  'color'         => 'default',
+  'size'          => 'large',
+  'variant'       => 'icon-only',
+  'icon'          => 'play-fill',
+  'aria_controls' => 'ticket-video-dialog',
+  'js_hook'       => 'js-component-modal-open',
+];
+$close_button     = [
+  'label'   => 'Close Video',
+  'element' => 'button',
+  'class'   => 'text-white hover:bg-white/10 hover:text-white',
+  'color'   => 'ghost',
+  'variant' => 'icon-only',
+  'icon'    => 'close-line',
+  'js_hook' => 'js-component-modal-close',
+];
+$youtube_button   = [
+  'label'   => 'Watch on YouTube',
+  'href'    => $video_url,
+  'color'   => 'secondary',
+  'variant' => 'pill',
+  'icon'    => '',
+];
 
 ?>
 <section class="site-ticket hidden fixed left-0 top-0 flex-col w-106 h-full lg:flex">
@@ -41,7 +70,14 @@ $ticket_event     = seed('curriculum.event', []);
             <div><?= e($ticket_event['venue']); ?></div>
           </div>
         </div>
-        <div class="aspect-video bg-tone-900 rounded-md"></div>
+        <div class="ticket-video relative grid place-items-center aspect-video rounded-md bg-tone-900 overflow-hidden">
+          <img
+            class="ticket-video-thumbnail absolute inset-0 size-full object-cover"
+            src="https://i.ytimg.com/vi/<?= e($video_id); ?>/maxresdefault.jpg"
+            alt="" width="1280" height="720" loading="lazy"
+          >
+          <?php component('button', $play_button); ?>
+        </div>
       </div>
     </div>
     <a
@@ -57,3 +93,21 @@ $ticket_event     = seed('curriculum.event', []);
     </a>
   </div>
 </section>
+<dialog id="ticket-video-dialog" aria-labelledby="ticket-video-title"
+  class="ticket-video-dialog w-full max-w-3xl mx-auto my-6 bg-transparent
+    js-component-modal js-component-ticket-video">
+  <div class="ticket-video-backdrop fixed inset-0 bg-tone-950 opacity-60 pointer-events-none" aria-hidden="true"></div>
+  <header class="ticket-video-header relative flex items-center justify-between gap-3 mb-3">
+    <h2 id="ticket-video-title" class="ticket-video-title text-2xl font-semibold text-white">ESGCP introduction</h2>
+    <?php component('button', $close_button); ?>
+  </header>
+  <iframe
+    class="ticket-video-player relative block w-full h-auto aspect-video rounded-md bg-tone-950"
+    data-src="https://www.youtube-nocookie.com/embed/<?= e($video_id); ?>?autoplay=1"
+    title="ESGCP official introduction video"
+    width="560" height="315" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay" allowfullscreen
+  ></iframe>
+  <div class="ticket-video-fallback relative flex justify-center mt-3">
+    <?php component('button', $youtube_button); ?>
+  </div>
+</dialog>

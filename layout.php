@@ -29,19 +29,33 @@
   <?php endif; ?>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+  <?php
+  $font_url = 'https://fonts.googleapis.com/css2?';
+  if (!empty($page_display_font)) {
+    $font_url .= 'family=' . rawurlencode($page_display_font) . '&';
+  }
+  $font_url .= 'family=Stack+Sans+Notch:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap';
+  ?>
+  <link href="<?= e($font_url); ?>" rel="stylesheet">
   <?php $stylesheet = 'assets/build/app.css'; ?>
   <?php if (is_file(__DIR__ . '/' . $stylesheet)): ?>
     <link rel="stylesheet" href="<?= e(asset_url($stylesheet)); ?>?v=<?= filemtime(__DIR__ . '/' . $stylesheet); ?>">
   <?php endif; ?>
+  <?php foreach ($page_styles ?? [] as $style_path): ?>
+    <link rel="stylesheet" href="<?= e(asset_url($style_path)); ?>?v=<?= filemtime(__DIR__ . '/' . $style_path); ?>">
+  <?php endforeach; ?>
   <?php foreach ($page_scripts ?? [] as $script_name): ?>
     <?php $script_path = 'assets/js/' . $script_name . '.js'; ?>
     <script src="<?= e(asset_url($script_path)); ?>?v=<?= filemtime(__DIR__ . '/' . $script_path); ?>" defer></script>
   <?php endforeach; ?>
 </head>
 <body class="text-base text-pretty color-default">
-  <main>
+  <?php if (!empty($page_has_main)): ?>
     <?= $content ?? ''; ?>
-  </main>
+  <?php else: ?>
+    <main>
+      <?= $content ?? ''; ?>
+    </main>
+  <?php endif; ?>
 </body>
 </html>

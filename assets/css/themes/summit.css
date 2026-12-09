@@ -1,0 +1,851 @@
+/* Page theme for /home-summit. Shared component styles come from app.css. */
+.summit {
+  --summit-ink: #191818;
+  --summit-muted: #575458;
+  --summit-line: #d5cfd7;
+  --summit-lilac: #edcef8;
+  --summit-blue: #a5d5ea;
+  --summit-yellow: #f2df6a;
+  --summit-peach: #ffc3a7;
+  --summit-green: #ade7aa;
+  --summit-paper: #f7f6f5;
+  --summit-radius: 6px;
+  --summit-display: "Boldonse", "Stack Sans Notch", system-ui, sans-serif;
+  --summit-text-xs: .75rem;
+  --summit-text-sm: .875rem;
+  --summit-text-base: 1rem;
+  --summit-text-lg: 1.125rem;
+  --summit-text-xl: clamp(1.125rem, 2vw, 1.75rem);
+  --summit-text-section: clamp(1.7rem, 3.3vw, 4rem);
+  --summit-text-hero: clamp(2.7rem, 5.5vw, 8rem);
+  --summit-text-footer: clamp(3.3rem, 11vw, 13rem);
+  --summit-section-space: clamp(3.5rem, 8vw, 9rem);
+  --summit-gutter: clamp(1.25rem, 5vw, 3rem);
+  color: var(--summit-ink);
+  background: white;
+  font: 400 var(--summit-text-base)/1.55 "Stack Sans Text", system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.summit :is(h1, h2, h3, h4, p, dl, ul, ol) { margin: 0; }
+.summit :is(ul, ol) { padding: 0; list-style: none; }
+.summit a { color: inherit; text-decoration: none; }
+.summit :is(a, summary, [tabindex="0"]):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.summit :is(section[id], div[id], main[id]) { scroll-margin-top: 1.25rem; }
+.summit svg:not(.button-glyph) { display: block; inline-size: 1em; block-size: 1em; flex: none; }
+
+.summit .summit-skip {
+  position: fixed;
+  z-index: 20;
+  inset: .75rem auto auto .75rem;
+  padding: .7rem 1rem;
+  transform: translateY(-150%);
+  background: white;
+  border: 1px solid;
+}
+
+.summit .summit-skip:focus { transform: translateY(0); }
+
+.summit-wrap {
+  width: min(70%, 83rem);
+  margin-inline: auto;
+}
+
+.summit-section { padding-block: var(--summit-section-space); }
+
+.summit-masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 3.55fr) minmax(0, 1fr);
+  gap: 8px;
+  min-height: clamp(34rem, 52vw, 65rem);
+  margin: 12px;
+}
+
+.summit-hero {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  border-radius: var(--summit-radius);
+  background: var(--summit-lilac);
+}
+
+.summit-bar {
+  z-index: 1;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: clamp(1rem, 1.8vw, 2rem);
+}
+
+.summit-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 400 var(--summit-text-xl)/1.2 var(--summit-display);
+  letter-spacing: -.04em;
+  white-space: nowrap;
+}
+
+.summit-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: clamp(.65rem, 2vw, 2.5rem);
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.summit-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.summit :is(.summit-nav, .summit-footer-nav) a:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+.summit .summit-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 44px;
+  padding: .25rem .25rem .25rem .9rem;
+  border: 1px solid var(--summit-ink);
+  border-radius: var(--summit-radius);
+  background: var(--summit-ink);
+  color: white;
+  font-size: var(--summit-text-sm);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.summit-cta-icon {
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 4px;
+  background: var(--summit-yellow);
+  color: var(--summit-ink);
+  font-size: var(--summit-text-lg);
+  flex: none;
+}
+
+.summit .summit-cta:hover { box-shadow: inset 0 0 0 1px white; }
+.summit .summit-cta:focus-visible { outline-color: var(--summit-ink); }
+
+.summit-poster {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: 4.5rem 1rem 6rem;
+  isolation: isolate;
+}
+
+.summit-cutout {
+  position: absolute;
+  z-index: -1;
+  top: -11%;
+  left: 17%;
+  width: clamp(9rem, 16vw, 20rem);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 43% center;
+  clip-path: polygon(34% 0, 54% 28%, 63% 20%, 65% 41%, 100% 31%, 81% 56%, 90% 66%, 65% 67%, 71% 100%,
+    48% 78%, 37% 82%, 35% 66%, 0 73%, 24% 50%, 14% 44%, 33% 36%);
+  rotate: -10deg;
+}
+
+.summit-poster-copy { text-align: center; }
+
+.summit-kicker {
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.summit .summit-title {
+  margin-top: .9rem;
+  font: 400 var(--summit-text-hero)/1.24 var(--summit-display);
+  letter-spacing: -.045em;
+  text-transform: uppercase;
+}
+
+.summit-title span { display: block; }
+.summit-sticker {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .45em .75em;
+  border: 1px solid;
+  color: var(--summit-ink);
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+  box-shadow: 2px 3px 0 rgb(25 24 24 / 12%);
+}
+
+.summit-sticker-city {
+  top: 42%;
+  left: 5%;
+  rotate: 13deg;
+  background: #f5e3ff;
+}
+
+.summit-sticker-claim {
+  top: 18%;
+  right: 17%;
+  rotate: 15deg;
+  background: var(--summit-blue);
+}
+
+.summit-sticker-date {
+  bottom: 10%;
+  left: 14%;
+  rotate: 18deg;
+  background: var(--summit-peach);
+  font-size: var(--summit-text-xl);
+  font-weight: 700;
+  letter-spacing: -.055em;
+}
+
+.summit-seal {
+  position: absolute;
+  right: 12%;
+  bottom: 12%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: .25rem;
+  width: clamp(4.75rem, 8vw, 8.25rem);
+  aspect-ratio: 1;
+  border: 1px dashed;
+  border-radius: 50%;
+  outline: 1px solid;
+  outline-offset: 4px;
+  background: var(--summit-lilac);
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  rotate: 10deg;
+}
+
+.summit-seal:hover { background: white; }
+.summit .summit-seal svg {
+  width: 2.15rem;
+  height: 2.15rem;
+  padding: .45rem;
+  rotate: 80deg;
+  border-radius: 50%;
+  color: white;
+  background: var(--summit-ink);
+}
+
+.summit-rail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 3fr) minmax(0, 1fr);
+  gap: 8px;
+}
+
+.summit-tiles { display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 8px; }
+
+.summit-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: clamp(.9rem, 1.7vw, 2rem);
+  border-radius: var(--summit-radius);
+}
+
+.summit-tile dt {
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.summit-tile dd,
+.summit .summit-tile-pass {
+  font: 400 var(--summit-text-xl)/1.28 var(--summit-display);
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+}
+
+.summit-tile-date { background: var(--summit-ink); color: white; }
+.summit-tile-venue { background: var(--summit-blue); }
+.summit-tile-audience { background: var(--summit-yellow); }
+
+.summit .summit-tile-pass {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background: var(--summit-peach);
+  text-align: center;
+}
+
+.summit-tile-pass:hover { box-shadow: inset 0 0 0 1px var(--summit-ink); }
+
+.summit .summit-heading {
+  max-width: 16ch;
+  font: 400 var(--summit-text-section)/1.23 var(--summit-display);
+  letter-spacing: -.045em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.summit-section-heading { position: relative; }
+.summit-section-heading-end { display: grid; justify-items: end; text-align: right; }
+
+.summit-section-heading-center {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.summit-label {
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: .65rem;
+  padding: .2rem .55rem;
+  rotate: -6deg;
+  border: 1px solid rgb(25 24 24 / 35%);
+  box-shadow: 2px 2px 0 rgb(25 24 24 / 12%);
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.summit-label-blue { background: var(--summit-blue); }
+.summit-label-lilac { background: var(--summit-lilac); }
+.summit-label-peach { background: var(--summit-peach); }
+
+.summit-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 5rem);
+  padding-bottom: var(--summit-section-space);
+  border-bottom: 1px solid var(--summit-line);
+}
+
+.summit-overview-copy { display: flex; flex-direction: column; justify-content: space-between; gap: 1.65rem; }
+.summit-overview-intro { max-width: 43ch; }
+
+.summit-overview-intro p + p {
+  margin-top: .65rem;
+  color: var(--summit-muted);
+  font-size: var(--summit-text-sm);
+}
+
+.summit-overview-title img {
+  width: 40%;
+  aspect-ratio: 1;
+  height: auto;
+  margin-inline: auto 0;
+  margin-bottom: 1rem;
+  border-radius: var(--summit-radius);
+  object-fit: cover;
+}
+
+.summit-overview-image {
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+  aspect-ratio: .8;
+  object-fit: cover;
+  object-position: 60% center;
+  border-radius: var(--summit-radius);
+}
+
+.summit .summit-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: 44px;
+  margin-top: 1rem;
+  font-size: var(--summit-text-sm);
+  font-weight: 700;
+}
+
+.summit-text-link span {
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 3px;
+  background: var(--summit-ink);
+  color: white;
+}
+
+.summit-text-link:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+.summit-spotlight {
+  display: grid;
+  isolation: isolate;
+  min-height: clamp(14rem, 37vw, 39rem);
+  border-radius: var(--summit-radius);
+  overflow: hidden;
+  background: var(--summit-ink);
+  color: white;
+}
+
+.summit-spotlight > * { grid-area: 1 / 1; }
+
+.summit-spotlight img {
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.summit-spotlight-copy {
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: .8rem;
+  padding: 2rem 1rem 1.5rem;
+  background: linear-gradient(transparent 27%, rgb(14 13 15 / 91%));
+  text-align: center;
+}
+
+.summit-spotlight-copy h2 {
+  max-width: 29ch;
+  font: 700 var(--summit-text-xl)/1.17 "Stack Sans Notch", system-ui, sans-serif;
+  text-wrap: balance;
+}
+
+.summit .summit-spotlight-copy .summit-cta:focus-visible { outline-color: white; }
+
+.summit .summit-trainer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 2rem;
+}
+
+.summit-trainer {
+  position: relative;
+  align-self: end;
+  min-width: 0;
+  border-radius: var(--summit-radius);
+  overflow: hidden;
+  background: var(--summit-ink);
+  color: white;
+}
+
+.summit-trainer img { width: 100%; height: auto; }
+.summit-trainer:nth-child(2) { margin-bottom: clamp(1rem, 4vw, 3.5rem); }
+
+.summit-trainer-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 2.15rem 1rem .9rem;
+  background: linear-gradient(transparent, rgb(15 14 15 / 92%) 85%);
+}
+
+.summit-trainer-caption h3 {
+  font: 700 var(--summit-text-lg)/1.08 "Stack Sans Notch", system-ui, sans-serif;
+  letter-spacing: -.04em;
+}
+
+.summit-trainer-caption p { margin-top: .2rem; font-size: var(--summit-text-xs); }
+
+.summit-evidence { background: var(--summit-peach); }
+
+.summit-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(.35rem, 2.4vw, 2.25rem);
+  margin-block: 2.5rem 1.7rem;
+}
+
+.summit-gallery img {
+  width: 100%;
+  height: clamp(9rem, 26vw, 32rem);
+  border-radius: var(--summit-radius);
+  object-fit: cover;
+}
+
+.summit .summit-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-inline: auto;
+}
+
+.summit-stat {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  gap: clamp(1rem, 4vw, 4rem);
+  padding: clamp(.75rem, 2vw, 1.7rem);
+  border: 1px solid rgb(25 24 24 / 25%);
+  border-radius: var(--summit-radius);
+  background: white;
+}
+
+.summit-stat dt { font-size: var(--summit-text-xs); text-transform: uppercase; line-height: 1.25; }
+.summit-stat dd { font: 400 var(--summit-text-section)/1.15 var(--summit-display); letter-spacing: -.09em; }
+
+.summit-supporters { padding-bottom: clamp(2.5rem, 5vw, 6rem); }
+.summit-logo-bands { display: grid; gap: 12px; margin-top: 2.5rem; }
+
+.summit-logo-band {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1px;
+  border-radius: var(--summit-radius);
+  background: var(--summit-lilac);
+  overflow: hidden;
+}
+
+.summit-logo-band[data-color="1"] { background: var(--summit-green); }
+.summit-logo-band[data-color="2"] { background: var(--summit-blue); }
+
+.summit-logo {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: clamp(.1rem, .5vw, .65rem) .4rem;
+  outline: 1px solid rgb(25 24 24 / 12%);
+}
+
+.summit .summit-logo svg {
+  width: min(100%, 9rem);
+  height: auto;
+  filter: grayscale(100%) contrast(1.25);
+  mix-blend-mode: multiply;
+}
+
+.summit-support { padding-top: clamp(2.5rem, 5vw, 6rem); overflow: hidden; }
+
+.summit-fan {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  width: min(62%, 63rem);
+  margin: 2.75rem auto -1.35rem;
+}
+
+.summit-fan img {
+  width: 148%;
+  max-width: none;
+  aspect-ratio: .78;
+  object-fit: cover;
+  border: 4px solid white;
+  border-radius: var(--summit-radius);
+  box-shadow: 0 0 0 1px #bdb9bd, 0 8px 35px rgb(25 24 24 / 20%);
+  rotate: -17deg;
+}
+
+.summit-fan img:nth-child(2) { z-index: 1; translate: -12% -7%; rotate: -8deg; }
+.summit-fan img:nth-child(3) { z-index: 2; translate: -16% -11%; rotate: 0deg; }
+.summit-fan img:nth-child(4) { z-index: 1; translate: -26% -7%; rotate: 8deg; }
+.summit-fan img:nth-child(5) { translate: -40%; rotate: 17deg; }
+
+.summit-pricing { position: relative; background: var(--summit-paper); }
+
+.summit-pricing-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+
+.summit-pricing-layout header p { max-width: 39ch; margin-top: .9rem; }
+.summit-pricing-claim { color: var(--summit-muted); font-size: var(--summit-text-xs); }
+
+.summit-pass-list {
+  padding: clamp(1rem, 2.25vw, 2.25rem);
+  border: 1px solid var(--summit-ink);
+  border-radius: var(--summit-radius);
+  background: white;
+  box-shadow: 5px 5px 0 var(--summit-ink);
+}
+
+.summit-pass-list h3 {
+  margin-bottom: .65rem;
+  font: 700 var(--summit-text-lg)/1.15 "Stack Sans Notch", system-ui, sans-serif;
+}
+
+.summit-pass { border-top: 1px solid var(--summit-line); }
+
+.summit-pass-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  padding-block: .55rem;
+  cursor: pointer;
+  font-size: var(--summit-text-sm);
+  font-weight: 600;
+  list-style: none;
+}
+
+.summit-pass-summary::-webkit-details-marker { display: none; }
+.summit-pass[open] summary svg { rotate: 180deg; }
+.summit-pass-price { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.summit-pass-details {
+  display: grid;
+  justify-items: start;
+  gap: .65rem;
+  padding: 0 0 1rem;
+  color: var(--summit-muted);
+  font-size: var(--summit-text-sm);
+}
+
+.summit-pass-details li { display: flex; align-items: baseline; gap: .45rem; }
+.summit-pass-details .summit-cta { margin-top: .35rem; }
+
+.summit-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+  margin: 2.75rem .65rem 2.75rem;
+}
+
+.summit-resource {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .4rem;
+  min-height: clamp(8.5rem, 16vw, 16rem);
+  padding: 1.25rem .75rem;
+  rotate: -5deg;
+  border: 1px solid;
+  border-radius: 3px;
+  background: var(--summit-lilac);
+  text-align: center;
+}
+
+.summit-resource:nth-child(2) { z-index: 1; rotate: 5deg; background: var(--summit-peach); }
+.summit-resource:nth-child(3) { rotate: -4deg; background: var(--summit-green); }
+.summit-resource:hover { box-shadow: 3px 4px 0 var(--summit-ink); }
+.summit .summit-resource svg { width: 2.1rem; height: 2.1rem; margin-bottom: .25rem; }
+
+.summit-resource h3 {
+  font: 400 clamp(.78rem, 1.6vw, 1.45rem)/1.3 var(--summit-display);
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+}
+
+.summit-resource p { font-size: var(--summit-text-xs); }
+
+.summit-exam {
+  display: grid;
+  justify-items: center;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.summit-exam p + p { margin-top: .25rem; color: var(--summit-muted); font-size: var(--summit-text-sm); }
+
+.summit .summit-exam-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.75rem, 3vw, 3rem);
+  margin: 1.25rem 0;
+}
+
+.summit-exam-facts dt { color: var(--summit-muted); font-size: var(--summit-text-xs); }
+.summit-exam-facts dd { font-weight: 700; font-size: var(--summit-text-lg); white-space: nowrap; }
+
+.summit-venue { padding-bottom: var(--summit-section-space); }
+
+.summit .summit-venue-heading {
+  margin-bottom: -.21em;
+  color: #e7e5e5;
+  font: 400 clamp(2.1rem, 8vw, 9.5rem)/1.15 var(--summit-display);
+  letter-spacing: -.08em;
+  text-transform: uppercase;
+}
+
+.summit-venue-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  overflow: hidden;
+  border-radius: var(--summit-radius);
+  background: #efeeeb;
+}
+
+.summit-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 19rem;
+  border: 0;
+  filter: grayscale(1);
+}
+
+.summit-venue-details {
+  display: grid;
+  justify-items: start;
+  align-content: space-between;
+  gap: 1.4rem;
+  padding: clamp(1.5rem, 3vw, 3rem);
+  background: var(--summit-ink);
+  color: white;
+}
+
+.summit-venue-details h3 {
+  margin-top: .5rem;
+  font: 700 var(--summit-text-xl)/1.1 "Stack Sans Notch", system-ui, sans-serif;
+  letter-spacing: -.05em;
+}
+
+.summit-venue-details address { margin-top: .35rem; font-style: normal; }
+
+.summit .summit-venue-notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .5rem;
+  font-size: var(--summit-text-xs);
+}
+
+.summit-venue-notes li { padding: .25rem .5rem; border: 1px solid #868286; border-radius: 3px; }
+.summit .summit-venue-details .button { color: var(--summit-ink); }
+.summit .summit-venue-details .button:focus-visible { outline-color: white; }
+
+.summit-footer {
+  padding: clamp(2rem, 5vw, 5rem) 0 max(4.5rem, 5vw);
+  background: var(--summit-green);
+}
+
+.summit-footer-inner { width: min(calc(100% - var(--summit-gutter) * 2), 105rem); margin-inline: auto; }
+
+.summit-footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin-bottom: clamp(1rem, 6vw, 6rem);
+  padding-bottom: .6rem;
+  border-bottom: 1px solid rgb(25 24 24 / 25%);
+  font-size: var(--summit-text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.summit-footer :is(nav a, .summit-back) { display: inline-flex; align-items: center; min-height: 44px; }
+
+.summit-footer .summit-back {
+  display: flex;
+  gap: .5rem;
+  width: fit-content;
+  margin-inline-start: auto;
+  font-size: var(--summit-text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.summit-back:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+.summit .summit-footer-wordmark {
+  margin-block: 1.1rem 1.5rem;
+  font: 400 var(--summit-text-footer)/1.25 var(--summit-display);
+  letter-spacing: -.055em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.summit-footer-wordmark span { display: block; }
+.summit .summit-footer-note {
+  padding-top: 1rem;
+  border-top: 1px solid rgb(25 24 24 / 25%);
+  font-size: var(--summit-text-xs);
+  text-align: center;
+}
+
+@media (max-width: 68rem) {
+  .summit-wrap { width: calc(100% - var(--summit-gutter) * 2); max-width: 56rem; }
+  .summit-bar { gap: .65rem; }
+  .summit-nav { column-gap: .7rem; }
+  .summit-sticker-city { top: 21%; left: 5%; }
+  .summit-sticker-claim { top: 15%; right: 9%; }
+  .summit-sticker-date { bottom: 8%; }
+  .summit-tile dd, .summit .summit-tile-pass { font-size: clamp(.9rem, 1.8vw, var(--summit-text-lg)); }
+}
+
+@media (max-width: 52rem) {
+  .summit { --summit-text-hero: clamp(2.2rem, 8vw, 4.25rem); }
+  .summit-masthead { grid-template-columns: minmax(0, 1fr); margin: 8px; }
+  .summit-poster { min-height: clamp(23rem, 66vw, 31rem); padding-inline: .8rem; }
+  .summit-rail { grid-template-rows: auto auto; }
+  .summit-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto; }
+  .summit-tile { min-height: 6.5rem; }
+  .summit .summit-tile-pass { min-height: 3.25rem; }
+  .summit-cutout { top: -4%; left: 10%; }
+  .summit-sticker-city { display: none; }
+  .summit-sticker-claim { top: 8%; right: 13%; }
+  .summit-sticker-date { bottom: 8%; }
+  .summit-seal { bottom: 9%; right: 10%; }
+}
+
+@media (max-width: 35rem) {
+  .summit {
+    --summit-text-hero: clamp(1.65rem, 8.15vw, 2.8rem);
+    --summit-text-footer: clamp(2.65rem, 12vw, 4.75rem);
+  }
+
+  .summit-bar { grid-template-columns: 1fr auto; padding: .75rem; gap: .35rem .65rem; }
+  .summit-nav { grid-row: 2; grid-column: 1 / -1; justify-content: space-between; gap: 0 .45rem; }
+  .summit-nav a { min-height: 40px; font-size: var(--summit-text-xs); }
+  .summit-poster { min-height: clamp(20.5rem, 68vw, 24rem); padding-block: 3.8rem 5rem; }
+  .summit-cutout { top: -4%; left: 4%; width: 6.2rem; }
+  .summit-poster-copy .summit-kicker { font-size: var(--summit-text-xs); }
+  .summit .summit-title { margin-top: .75rem; }
+  .summit-sticker-claim { top: 6%; right: 7%; rotate: 9deg; }
+  .summit-sticker-date { bottom: 7%; left: 8%; font-size: var(--summit-text-base); rotate: 13deg; }
+  .summit-seal { right: 9%; bottom: 7%; width: 3.85rem; }
+  .summit .summit-seal svg { width: 1.5rem; height: 1.5rem; padding: .3rem; }
+  .summit-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .summit-tile { min-height: 5.5rem; padding: .75rem; }
+  .summit-tile dd, .summit .summit-tile-pass { font-size: var(--summit-text-sm); }
+  .summit-tile-audience { grid-column: 1 / -1; min-height: auto; flex-direction: row; align-items: center; }
+  .summit-tile-audience dd { text-align: right; }
+  .summit-tile-audience dt { flex: none; }
+
+  .summit-overview { grid-template-columns: minmax(0, 1fr); }
+  .summit-overview-copy { gap: 1.2rem; }
+  .summit-overview-intro { order: 1; }
+  .summit-overview-title img { display: none; }
+  .summit-overview-image { min-height: 0; aspect-ratio: 1.42; }
+  .summit-section-heading-end { justify-items: start; text-align: left; }
+
+  .summit .summit-trainer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .summit-trainer:nth-child(2) { margin-bottom: 0; }
+  .summit-trainer-caption { padding: 1.85rem .65rem .6rem; }
+  .summit-trainer-caption h3 { font-size: var(--summit-text-base); }
+  .summit-gallery { gap: 5px; margin-block: 1.5rem 1rem; }
+  .summit .summit-stats { gap: 6px; }
+  .summit-stat { padding: .65rem .6rem; }
+  .summit-logo-band { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .summit-fan { width: 80%; margin-top: 2rem; }
+  .summit-pricing-layout { grid-template-columns: minmax(0, 1fr); }
+  .summit-resource-grid { gap: .4rem; margin: 1.5rem 0 2rem; }
+  .summit-resource { padding: .75rem .3rem; }
+  .summit-resource p { font-size: var(--summit-text-xs); line-height: 1.3; }
+  .summit-venue-layout { grid-template-columns: minmax(0, 1fr); }
+  .summit-map { min-height: 13rem; }
+}
+
+@media (max-width: 24rem) {
+  .summit .summit-cta { gap: .45rem; }
+  .summit-nav { column-gap: .25rem; }
+  .summit-nav a { font-size: .6875rem; }
+  .summit-resource-grid { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .summit-resource, .summit-resource:nth-child(n) { rotate: none; min-height: 6rem; }
+}

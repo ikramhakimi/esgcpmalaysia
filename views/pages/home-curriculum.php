@@ -3,7 +3,7 @@
 $page_title       = seed('curriculum.meta.title');
 $page_current     = 'home-curriculum';
 $page_description = seed('curriculum.meta.description');
-$page_scripts     = ['site-header', 'marquee', 'hero-chips', 'topic-tags'];
+$page_scripts     = ['site-header', 'marquee', 'hero-chips', 'topic-tags', 'modal', 'curriculum-ticket'];
 
 ?>
 <?php section('curriculum/ticket'); ?>

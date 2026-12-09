@@ -92,8 +92,11 @@ function render_route(string $project_root, string $request_path): string
 {
   $server_state = $_SERVER;
 
-  $_SERVER['REQUEST_URI'] = $request_path;
-  $_SERVER['SCRIPT_NAME'] = '/index.php';
+  $route_depth = substr_count(trim($request_path, '/'), '/');
+
+  $_SERVER['REQUEST_URI']         = $request_path;
+  $_SERVER['SCRIPT_NAME']         = '/index.php';
+  $_SERVER['STATIC_ASSET_PREFIX'] = $route_depth === 0 ? './' : str_repeat('../', $route_depth);
 
   ob_start();
   include $project_root . '/index.php';

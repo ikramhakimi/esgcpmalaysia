@@ -127,7 +127,11 @@ if (!function_exists('seed')) {
 if (!function_exists('asset_url')) {
   function asset_url(string $path): string
   {
-    $asset_path  = ltrim($path, '/');
+    $asset_path = ltrim($path, '/');
+    if (isset($_SERVER['STATIC_ASSET_PREFIX']) && strpos($asset_path, 'assets/') === 0) {
+      return $_SERVER['STATIC_ASSET_PREFIX'] . $asset_path;
+    }
+
     $script_name = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '');
     $base_path   = rtrim(dirname($script_name), '/');
 
