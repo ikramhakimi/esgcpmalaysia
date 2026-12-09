@@ -48,7 +48,12 @@ $pricing_hrd    = seed('curriculum.programme.hrd_corp', []);
                 <span class="sr-only">, was</span>
                 <s class="text-lg color-muted"><?= e($pricing_plan['price_was']); ?></s>
               </p>
-              <a href="#" class="button button-large button-secondary button-pill w-full mt-6">Register</a>
+              <a
+                href="<?= e(asset_url('register') . '?plan=' . urlencode(strtolower($pricing_plan['name']))); ?>"
+                class="button button-large button-secondary button-pill w-full mt-6"
+              >
+                Register
+              </a>
             </div>
             <div class="pricing-plan-features p-4 border-t border-tone-400/40">
               <p class="text-xs color-muted">Includes:</p>

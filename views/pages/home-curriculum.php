@@ -22,10 +22,11 @@ $page_scripts     = ['site-header', 'marquee', 'hero-chips', 'topic-tags', 'moda
 <?php section('curriculum/testimonial'); ?>
 <?php section('curriculum/venue'); ?>
 <?php section('curriculum/pricing'); ?>
-<?php section('curriculum/cta'); ?>
 <?php section('curriculum/supporting-organizations'); ?>
+<?php section('curriculum/cta'); ?>
 <?php section('curriculum/_footer'); ?>
 </div>
+<?php component('partials/presentation-switcher', ['current_page' => $page_current]); ?>
 <?php // Fixed frame masks content at the viewport edges so the panel keeps rounded corners while scrolling. ?>
 <div class="site-frame pointer-events-none fixed inset-0 z-10" aria-hidden="true">
   <div class="site-frame-bar absolute inset-x-0 top-0 h-2.5 bg-white"></div>

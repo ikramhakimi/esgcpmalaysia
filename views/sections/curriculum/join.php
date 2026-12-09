@@ -74,7 +74,18 @@ $join_ticket_meta = [
           bg-amber-300 text-tone-900
           md:flex-col md:items-start md:justify-between md:rounded-r-xl md:rounded-bl-none md:border-t-0 md:border-l"
       >
-        <div class="join-ticket-code size-20 shrink-0 rounded-md bg-tone-900/80 md:size-24"></div>
+        <svg
+          class="join-ticket-code h-12 w-20 shrink-0 fill-current md:w-24"
+          viewBox="0 0 96 48"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M0 0h2v48H0z M4 0h4v48H4z M10 0h1v48h-1z M13 0h3v48h-3z M19 0h2v48h-2z
+            M23 0h5v48h-5z M30 0h2v48h-2z M34 0h1v48h-1z M38 0h4v48h-4z M44 0h2v48h-2z
+            M48 0h6v48h-6z M57 0h1v48h-1z M60 0h3v48h-3z M65 0h2v48h-2z M69 0h4v48h-4z
+            M76 0h1v48h-1z M79 0h5v48h-5z M86 0h2v48h-2z M90 0h3v48h-3z M95 0h1v48h-1z"/>
+        </svg>
         <dl class="flex flex-col gap-3 text-xs">
           <?php foreach ($join_ticket_meta as $join_ticket_meta_item): ?>
             <div>

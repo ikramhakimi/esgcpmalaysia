@@ -14,6 +14,7 @@ $speakers = seed('curriculum.trainers', []);
           <?php component('thumbnail', [
             'type' => 'avatar',
             'size' => 'full',
+            'src'  => $speaker['portrait'] ?? '',
           ]); ?>
           <div class="speaker-content min-w-0">
             <h3 class="speaker-name font-semibold text-xl text-pretty color-strong md:text-2xl"><?= e($speaker['name']); ?></h3>

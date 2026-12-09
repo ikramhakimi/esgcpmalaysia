@@ -34,3 +34,4 @@ $page_has_main     = true;
 
   <?php section('summit/_footer'); ?>
 </div>
+<?php component('partials/presentation-switcher', ['current_page' => $page_current]); ?>

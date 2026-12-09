@@ -7,16 +7,18 @@
       <meta name="description" content="Three days of ESG training in Kuala Lumpur, ending with the ESGCP exam. For business leaders, ESG professionals and anyone building ESG expertise. HRD Corp claimable.">
               <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="./assets/build/app.css?v=1796765166">
-            <script src="./assets/js/site-header.js?v=1796397357" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&amp;family=Stack+Sans+Text:wght@200..700&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/build/app.css?v=1796802843">
+              <script src="./assets/js/site-header.js?v=1796397357" defer></script>
           <script src="./assets/js/marquee.js?v=1796436023" defer></script>
           <script src="./assets/js/hero-chips.js?v=1796449800" defer></script>
           <script src="./assets/js/topic-tags.js?v=1796643610" defer></script>
+          <script src="./assets/js/modal.js?v=1796202872" defer></script>
+          <script src="./assets/js/curriculum-ticket.js?v=1796781721" defer></script>
   </head>
 <body class="text-base text-pretty color-default">
-  <main>
-    <section class="site-ticket hidden fixed left-0 top-0 flex-col w-106 h-full lg:flex">
+      <main>
+      <section class="site-ticket hidden fixed left-0 top-0 flex-col w-106 h-full lg:flex">
   <div class="ticket flex-1 flex flex-col justify-between bg-violet-700 text-violet-300 rounded-lg m-2.5 overflow-hidden">
     <div class="flex-1 p-6 flex flex-col justify-between">
       <div class=" text-xs flex justify-between items-center">
@@ -49,7 +51,19 @@
             <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="size-4 shrink-0"><path d="M12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995L16.9497 15.9497ZM12 13C10.8954 13 10 12.1046 10 11C10 9.89543 10.8954 9 12 9C13.1046 9 14 9.89543 14 11C14 12.1046 13.1046 13 12 13Z"/></svg>            <div>KL Convention Centre</div>
           </div>
         </div>
-        <div class="aspect-video bg-tone-900 rounded-md"></div>
+        <div class="ticket-video relative grid place-items-center aspect-video rounded-md bg-tone-900 overflow-hidden">
+          <img
+            class="ticket-video-thumbnail absolute inset-0 size-full object-cover"
+            src="https://i.ytimg.com/vi/um33ftTbSoA/maxresdefault.jpg"
+            alt="" width="1280" height="720" loading="lazy"
+          >
+          <a href="https://www.youtube.com/watch?v=um33ftTbSoA" class="button button-large button-default button-icon-only ticket-video-play relative js-component-modal-open"
+  title="Play ESGCP Introduction"    aria-controls="ticket-video-dialog">
+    <span class="button-label">Play ESGCP Introduction</span>
+      <span class="button-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="button-glyph"><path d="M19.376 12.4161L8.77735 19.4818C8.54759 19.635 8.23715 19.5729 8.08397 19.3432C8.02922 19.261 8 19.1645 8 19.0658V4.93433C8 4.65818 8.22386 4.43433 8.5 4.43433C8.59871 4.43433 8.69522 4.46355 8.77735 4.5183L19.376 11.584C19.6057 11.7372 19.6678 12.0477 19.5146 12.2774C19.478 12.3323 19.4309 12.3795 19.376 12.4161Z"/></svg>    </span>
+  </a>
+        </div>
       </div>
     </div>
     <a
@@ -64,6 +78,32 @@
     </a>
   </div>
 </section>
+<dialog id="ticket-video-dialog" aria-labelledby="ticket-video-title"
+  class="ticket-video-dialog w-full max-w-3xl mx-auto my-6 bg-transparent
+    js-component-modal js-component-ticket-video">
+  <div class="ticket-video-backdrop fixed inset-0 bg-tone-950 opacity-60 pointer-events-none" aria-hidden="true"></div>
+  <header class="ticket-video-header relative flex items-center justify-between gap-3 mb-3">
+    <h2 id="ticket-video-title" class="ticket-video-title text-2xl font-semibold text-white">ESGCP introduction</h2>
+    <button type="button" class="button button-medium button-ghost button-icon-only text-white hover:bg-white/10 hover:text-white js-component-modal-close"
+      title="Close Video"        >
+    <span class="button-label">Close Video</span>
+      <span class="button-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="button-glyph"><path d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"/></svg>    </span>
+    </button>
+  </header>
+  <iframe
+    class="ticket-video-player relative block w-full h-auto aspect-video rounded-md bg-tone-950"
+    data-src="https://www.youtube-nocookie.com/embed/um33ftTbSoA?autoplay=1"
+    title="ESGCP official introduction video"
+    width="560" height="315" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay" allowfullscreen
+  ></iframe>
+  <div class="ticket-video-fallback relative flex justify-center mt-3">
+    <a href="https://www.youtube.com/watch?v=um33ftTbSoA" class="button button-medium button-secondary button-pill"
+      >
+    <span class="button-label">Watch on YouTube</span>
+  </a>
+  </div>
+</dialog>
 <div class="site-content min-h-[calc(100vh-1.25rem)] m-2.5 rounded-lg bg-tone-200 lg:ml-106">
 <nav
   class="site-header sticky top-2.5 z-1 -mb-17 transition-transform duration-300 ease-out bg-tone-200
@@ -105,7 +145,7 @@
           </ul>
     <div class="hero-headline my-10">
       <h1 class="font-semibold text-7xl color-strong">
-        Train in ESG. Work 
+        Train in ESG. Work
         <br>
         towards certification.
       </h1>
@@ -303,7 +343,7 @@
     <ul class="expect-list grid md:grid-cols-2">
               <li
           class="expect-item flex flex-col gap-4 py-8 border-b border-tone-300
-            last:border-b-0 
+            last:border-b-0
             md:pr-10 md:nth-last-2:border-b-0"
         >
           <span class="expect-icon flex-center size-12 rounded-md bg-violet-700 text-white md:size-14">
@@ -315,7 +355,7 @@
         </li>
               <li
           class="expect-item flex flex-col gap-4 py-8 border-b border-tone-300
-            last:border-b-0 
+            last:border-b-0
             md:pr-10 md:nth-last-2:border-b-0"
         >
           <span class="expect-icon flex-center size-12 rounded-md bg-violet-700 text-white md:size-14">
@@ -327,7 +367,7 @@
         </li>
               <li
           class="expect-item flex flex-col gap-4 py-8 border-b border-tone-300
-            last:border-b-0 
+            last:border-b-0
             md:pr-10 md:nth-last-2:border-b-0"
         >
           <span class="expect-icon flex-center size-12 rounded-md bg-violet-700 text-white md:size-14">
@@ -339,7 +379,7 @@
         </li>
               <li
           class="expect-item flex flex-col gap-4 py-8 border-b border-tone-300
-            last:border-b-0 
+            last:border-b-0
             md:pr-10 md:nth-last-2:border-b-0"
         >
           <span class="expect-icon flex-center size-12 rounded-md bg-violet-700 text-white md:size-14">
@@ -490,7 +530,7 @@
           aria-hidden="true"
         >
           17:00        </span>
-      
+
               <div
           class="agenda-day flex flex-col gap-4 py-8 border-b border-tone-300
             last:border-b-0
@@ -808,7 +848,9 @@
     <ul class="speakers-list grid gap-10 mt-8 sm:grid-cols-3 sm:gap-6 lg:gap-8">
               <li class="speaker-item flex flex-col gap-5 min-w-0">
           <span class="thumbnail thumbnail-avatar thumbnail-full flex-center aspect-square w-full  relative overflow-hidden rounded-lg bg-tone-300 color-muted" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="solar-user thumbnail-icon size-5"><circle cx="12" cy="6" r="4" stroke-linecap="round" stroke="currentColor"/><path d="M20 17.5C20 19.9853 20 22 12 22C4 22 4 19.9853 4 17.5C4 15.0147 7.58172 13 12 13C16.4183 13 20 15.0147 20 17.5Z" stroke-linecap="round" stroke="currentColor"/></svg>  </span>
+      <img src="./assets/images/home/ioannes-tang.webp" alt="" width="96" height="96" loading="lazy"
+      class="thumbnail-image absolute inset-0 size-full object-cover">
+  </span>
           <div class="speaker-content min-w-0">
             <h3 class="speaker-name font-semibold text-xl text-pretty color-strong md:text-2xl">Ioannes Tang Yu Hoe</h3>
             <p class="speaker-role mt-1 text-base color-default">Lead trainer</p>
@@ -817,7 +859,9 @@
         </li>
               <li class="speaker-item flex flex-col gap-5 min-w-0">
           <span class="thumbnail thumbnail-avatar thumbnail-full flex-center aspect-square w-full  relative overflow-hidden rounded-lg bg-tone-300 color-muted" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="solar-user thumbnail-icon size-5"><circle cx="12" cy="6" r="4" stroke-linecap="round" stroke="currentColor"/><path d="M20 17.5C20 19.9853 20 22 12 22C4 22 4 19.9853 4 17.5C4 15.0147 7.58172 13 12 13C16.4183 13 20 15.0147 20 17.5Z" stroke-linecap="round" stroke="currentColor"/></svg>  </span>
+      <img src="./assets/images/home/wendy-gan.webp" alt="" width="96" height="96" loading="lazy"
+      class="thumbnail-image absolute inset-0 size-full object-cover">
+  </span>
           <div class="speaker-content min-w-0">
             <h3 class="speaker-name font-semibold text-xl text-pretty color-strong md:text-2xl">Wendy Gan Siew Wei</h3>
             <p class="speaker-role mt-1 text-base color-default">Trainer</p>
@@ -826,7 +870,9 @@
         </li>
               <li class="speaker-item flex flex-col gap-5 min-w-0">
           <span class="thumbnail thumbnail-avatar thumbnail-full flex-center aspect-square w-full  relative overflow-hidden rounded-lg bg-tone-300 color-muted" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="solar-user thumbnail-icon size-5"><circle cx="12" cy="6" r="4" stroke-linecap="round" stroke="currentColor"/><path d="M20 17.5C20 19.9853 20 22 12 22C4 22 4 19.9853 4 17.5C4 15.0147 7.58172 13 12 13C16.4183 13 20 15.0147 20 17.5Z" stroke-linecap="round" stroke="currentColor"/></svg>  </span>
+      <img src="./assets/images/home/kelsey-chen.webp" alt="" width="96" height="96" loading="lazy"
+      class="thumbnail-image absolute inset-0 size-full object-cover">
+  </span>
           <div class="speaker-content min-w-0">
             <h3 class="speaker-name font-semibold text-xl text-pretty color-strong md:text-2xl">Kelsey Chen</h3>
             <p class="speaker-role mt-1 text-base color-default">Sustainability manager</p>
@@ -1060,7 +1106,18 @@
           bg-amber-300 text-tone-900
           md:flex-col md:items-start md:justify-between md:rounded-r-xl md:rounded-bl-none md:border-t-0 md:border-l"
       >
-        <div class="join-ticket-code size-20 shrink-0 rounded-md bg-tone-900/80 md:size-24"></div>
+        <svg
+          class="join-ticket-code h-12 w-20 shrink-0 fill-current md:w-24"
+          viewBox="0 0 96 48"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M0 0h2v48H0z M4 0h4v48H4z M10 0h1v48h-1z M13 0h3v48h-3z M19 0h2v48h-2z
+            M23 0h5v48h-5z M30 0h2v48h-2z M34 0h1v48h-1z M38 0h4v48h-4z M44 0h2v48h-2z
+            M48 0h6v48h-6z M57 0h1v48h-1z M60 0h3v48h-3z M65 0h2v48h-2z M69 0h4v48h-4z
+            M76 0h1v48h-1z M79 0h5v48h-5z M86 0h2v48h-2z M90 0h3v48h-3z M95 0h1v48h-1z"/>
+        </svg>
         <dl class="flex flex-col gap-3 text-xs">
                       <div>
               <dt class="opacity-60">Ticket number</dt>
@@ -1201,7 +1258,12 @@
                 <span class="sr-only">, was</span>
                 <s class="text-lg color-muted">RM 1,599</s>
               </p>
-              <a href="#" class="button button-large button-secondary button-pill w-full mt-6">Register</a>
+              <a
+                href="/register?plan=standard"
+                class="button button-large button-secondary button-pill w-full mt-6"
+              >
+                Register
+              </a>
             </div>
             <div class="pricing-plan-features p-4 border-t border-tone-400/40">
               <p class="text-xs color-muted">Includes:</p>
@@ -1235,7 +1297,12 @@
                 <span class="sr-only">, was</span>
                 <s class="text-lg color-muted">RM 2,099</s>
               </p>
-              <a href="#" class="button button-large button-secondary button-pill w-full mt-6">Register</a>
+              <a
+                href="/register?plan=premium"
+                class="button button-large button-secondary button-pill w-full mt-6"
+              >
+                Register
+              </a>
             </div>
             <div class="pricing-plan-features p-4 border-t border-tone-400/40">
               <p class="text-xs color-muted">Includes:</p>
@@ -1275,6 +1342,384 @@
         HRD Corp claimable · Programme no. 10001752441      </p>
     </div>
   </div>
+</section>
+<section class="section supporting-organizations" aria-labelledby="supporting-organizations-heading">
+  <div class="section-container w-full max-w-5xl mx-auto px-6">
+    <div class="section-header text-center">
+      <p class="section-label text-base color-muted">Supporting organizations</p>
+      <h2
+        id="supporting-organizations-heading"
+        class="section-title mt-2 font-semibold text-2xl text-balance color-strong md:text-3xl"
+      >
+        Supported by industry and professional bodies
+      </h2>
+      <p class="section-description max-w-md mx-auto mt-3 text-base color-default">
+        Our supporting organizations help build ESG expertise and promote the ESGCP exam.
+      </p>
+    </div>
+  </div>
+  <ul class="organization-logos flex flex-wrap justify-center gap-1 mt-8 px-6" role="list">
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="0 0 144 96"
+          role="img"
+          aria-label="University of Nottingham Malaysia"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="144 0 144 96"
+          role="img"
+          aria-label="MyCREST"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="288 0 144 96"
+          role="img"
+          aria-label="CIDB Malaysia"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="432 0 144 96"
+          role="img"
+          aria-label="Hong Kong Investor Relations Association"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="576 0 144 96"
+          role="img"
+          aria-label="Certified ESG Strategists"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="0 96 144 96"
+          role="img"
+          aria-label="The Hong Kong Chartered Governance Institute"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="144 96 144 96"
+          role="img"
+          aria-label="Our Hong Kong Foundation"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="288 96 144 96"
+          role="img"
+          aria-label="Green Council"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="432 96 144 96"
+          role="img"
+          aria-label="Hong Kong Institute of Certified Public Accountants"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="576 96 144 96"
+          role="img"
+          aria-label="The Hong Kong Association of Financial Advisors"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="0 192 144 96"
+          role="img"
+          aria-label="CPA Australia"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="144 192 144 96"
+          role="img"
+          aria-label="ASTRI"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="288 192 144 96"
+          role="img"
+          aria-label="Institute of Compliance Officers"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="432 192 144 96"
+          role="img"
+          aria-label="GBA Carbon Neutrality Association"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="576 192 144 96"
+          role="img"
+          aria-label="ESG Academy"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="0 288 144 96"
+          role="img"
+          aria-label="Federation of Hong Kong Industries"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="144 288 144 96"
+          role="img"
+          aria-label="Lingnan University"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="288 288 144 96"
+          role="img"
+          aria-label="Hong Kong Green Building Council"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="432 288 144 96"
+          role="img"
+          aria-label="Association of Family Offices in Asia"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="576 288 144 96"
+          role="img"
+          aria-label="Public Interest Entity Auditors Association Limited"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="0 384 144 96"
+          role="img"
+          aria-label="Grant Thornton"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="144 384 144 96"
+          role="img"
+          aria-label="EY"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="288 384 144 96"
+          role="img"
+          aria-label="Association of Hong Kong Capital Market Practitioners"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="432 384 144 96"
+          role="img"
+          aria-label="Chartered Accountants Australia and New Zealand"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="576 384 144 96"
+          role="img"
+          aria-label="CRECCHKI"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="0 480 144 96"
+          role="img"
+          aria-label="Tech on Fire"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="144 480 144 96"
+          role="img"
+          aria-label="BDO"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="288 480 144 96"
+          role="img"
+          aria-label="Greater Bay Area Hong Kong Women Entrepreneurs Association"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="432 480 144 96"
+          role="img"
+          aria-label="The Hong Kong Independent Non-Executive Director Association"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+                <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
+        <svg
+          class="organization-logo-image w-full h-auto overflow-hidden"
+          width="144"
+          height="96"
+          viewBox="576 480 144 96"
+          role="img"
+          aria-label="Institute of Financial Planners of Hong Kong"
+        >
+          <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
+        </svg>
+      </li>
+      </ul>
 </section>
 <section class="cta overflow-hidden pt-16 bg-tone-950 md:pt-24" aria-labelledby="cta-heading">
   <div class="section-container flex flex-col items-center w-full max-w-6xl mx-auto px-6 text-center">
@@ -1331,384 +1776,6 @@
         loading="lazy"
       >
       </div>
-</section>
-<section class="section supporting-organizations" aria-labelledby="supporting-organizations-heading">
-  <div class="section-container w-full max-w-5xl mx-auto px-6">
-    <div class="section-header text-center">
-      <p class="section-label text-base color-muted">Supporting organizations</p>
-      <h2
-        id="supporting-organizations-heading"
-        class="section-title mt-2 font-semibold text-2xl text-balance color-strong md:text-3xl"
-      >
-        Supported by industry and professional bodies
-      </h2>
-      <p class="section-description max-w-md mx-auto mt-3 text-base color-default">
-        Our supporting organizations help build ESG expertise and promote the ESGCP exam.
-      </p>
-    </div>
-    <ul class="organization-logos flex flex-wrap justify-center mt-8 gap-1" role="list">
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="0 0 144 96"
-            role="img"
-            aria-label="University of Nottingham Malaysia"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="144 0 144 96"
-            role="img"
-            aria-label="MyCREST"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="288 0 144 96"
-            role="img"
-            aria-label="CIDB Malaysia"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="432 0 144 96"
-            role="img"
-            aria-label="Hong Kong Investor Relations Association"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="576 0 144 96"
-            role="img"
-            aria-label="Certified ESG Strategists"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="0 96 144 96"
-            role="img"
-            aria-label="The Hong Kong Chartered Governance Institute"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="144 96 144 96"
-            role="img"
-            aria-label="Our Hong Kong Foundation"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="288 96 144 96"
-            role="img"
-            aria-label="Green Council"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="432 96 144 96"
-            role="img"
-            aria-label="Hong Kong Institute of Certified Public Accountants"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="576 96 144 96"
-            role="img"
-            aria-label="The Hong Kong Association of Financial Advisors"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="0 192 144 96"
-            role="img"
-            aria-label="CPA Australia"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="144 192 144 96"
-            role="img"
-            aria-label="ASTRI"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="288 192 144 96"
-            role="img"
-            aria-label="Institute of Compliance Officers"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="432 192 144 96"
-            role="img"
-            aria-label="GBA Carbon Neutrality Association"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="576 192 144 96"
-            role="img"
-            aria-label="ESG Academy"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="0 288 144 96"
-            role="img"
-            aria-label="Federation of Hong Kong Industries"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="144 288 144 96"
-            role="img"
-            aria-label="Lingnan University"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="288 288 144 96"
-            role="img"
-            aria-label="Hong Kong Green Building Council"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="432 288 144 96"
-            role="img"
-            aria-label="Association of Family Offices in Asia"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="576 288 144 96"
-            role="img"
-            aria-label="Public Interest Entity Auditors Association Limited"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="0 384 144 96"
-            role="img"
-            aria-label="Grant Thornton"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="144 384 144 96"
-            role="img"
-            aria-label="EY"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="288 384 144 96"
-            role="img"
-            aria-label="Association of Hong Kong Capital Market Practitioners"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="432 384 144 96"
-            role="img"
-            aria-label="Chartered Accountants Australia and New Zealand"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="576 384 144 96"
-            role="img"
-            aria-label="CRECCHKI"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="0 480 144 96"
-            role="img"
-            aria-label="Tech on Fire"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="144 480 144 96"
-            role="img"
-            aria-label="BDO"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="288 480 144 96"
-            role="img"
-            aria-label="Greater Bay Area Hong Kong Women Entrepreneurs Association"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="432 480 144 96"
-            role="img"
-            aria-label="The Hong Kong Independent Non-Executive Director Association"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-                      <li class="organization-logo w-1/2 max-w-40 p-5 bg-white rounded-lg">
-          <svg
-            class="organization-logo-image w-full h-auto overflow-hidden"
-            width="144"
-            height="96"
-            viewBox="576 480 144 96"
-            role="img"
-            aria-label="Institute of Financial Planners of Hong Kong"
-          >
-            <image href="./assets/images/logos-sprite.webp" width="720" height="576"></image>
-          </svg>
-        </li>
-          </ul>
-  </div>
 </section>
 <footer class="site-footer py-16 rounded-b-lg bg-tone-900 md:py-24">
   <div class="section-container flex flex-col items-center gap-12 w-full max-w-6xl mx-auto px-6 md:gap-14">
@@ -1792,6 +1859,23 @@
   </div>
 </footer>
 </div>
+<div class="presentation-switcher fixed inset-x-0 bottom-4 z-30 flex justify-center pointer-events-none">
+  <nav
+    class="presentation-switcher-links flex gap-1 p-1 font-sans rounded-full bg-tone-950 shadow-lg pointer-events-auto"
+    aria-label="Homepage presentations"
+  >
+                <a
+        href="/home-curriculum"
+        class="presentation-switcher-link flex items-center min-h-11 px-4 text-xs font-semibold rounded-full
+          bg-white color-strong"
+        aria-current="page"      >Curriculum</a>
+                <a
+        href="/home-summit"
+        class="presentation-switcher-link flex items-center min-h-11 px-4 text-xs font-semibold rounded-full
+          text-white"
+              >Summit</a>
+      </nav>
+</div>
 <div class="site-frame pointer-events-none fixed inset-0 z-10" aria-hidden="true">
   <div class="site-frame-bar absolute inset-x-0 top-0 h-2.5 bg-white"></div>
   <div class="site-frame-bar absolute inset-x-0 bottom-0 h-2.5 bg-white"></div>
@@ -1812,6 +1896,6 @@
       bg-[radial-gradient(circle_at_0_0,transparent_0.5rem,white_calc(0.5rem+0.5px))]"
   ></div>
 </div>
-  </main>
-</body>
+    </main>
+  </body>
 </html>

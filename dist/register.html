@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register · ESG Certified Professional (ESGCP) Programme</title>
+      <meta name="description" content="Three days of ESG training in Kuala Lumpur, ending with the ESGCP exam.">
+              <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&amp;family=Stack+Sans+Text:wght@200..700&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./assets/build/app.css?v=1796802843">
+      </head>
+<body class="text-base text-pretty color-default">
+      <main>
+      <div class="site-content min-h-[calc(100vh-1.25rem)] m-2.5 rounded-lg bg-tone-200">
+  <div class="register w-full max-w-2xl mx-auto px-6 py-12 md:py-20">
+    <a href="/home-curriculum" class="register-back inline-flex items-center gap-2 text-sm link">
+      <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="size-5"><path d="M10.8284 12.0007L15.7782 16.9504L14.364 18.3646L8 12.0007L14.364 5.63672L15.7782 7.05093L10.8284 12.0007Z"/></svg>      <span>Back to Programme</span>
+    </a>
+
+    <header class="register-header mt-8">
+      <h1 class="register-title font-semibold text-4xl color-strong md:text-5xl">Register for ESGCP</h1>
+      <p class="register-description mt-4 text-base color-default">
+        Aug 13–15, 2027 · Kuala Lumpur Convention Centre.
+        Three days of training, ending with the ESGCP exam.
+      </p>
+    </header>
+
+    <form action="#" method="post" class="register-form flex flex-col gap-8 mt-10 p-6 rounded-xl bg-white md:p-10">
+      <fieldset class="register-section flex flex-col gap-6">
+        <legend class="register-section-title font-semibold text-lg color-strong float-left w-full">Your pass</legend>
+
+        <fieldset class="field">
+          <legend class="field-label">Pass</legend>
+          <div class="flex flex-col items-start gap-2">
+                                        <label for="register-plan-standard"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-plan-standard" type="radio" value="standard"
+      name="plan"            checked                              class="choice-control ">
+          <span aria-hidden="true" class="radio-circle"></span>
+      </span>
+  <span class="choice-text">
+    Standard · RM 1,299      </span>
+</label>
+                                        <label for="register-plan-premium"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-plan-premium" type="radio" value="premium"
+      name="plan"                                          class="choice-control ">
+          <span aria-hidden="true" class="radio-circle"></span>
+      </span>
+  <span class="choice-text">
+    Premium · RM 1,799      </span>
+</label>
+                      </div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend class="field-label">Exam Language</legend>
+          <div class="flex flex-wrap gap-x-6 gap-y-3">
+                          <label for="register-language-english"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-language-english" type="radio" value="english"
+      name="exam_language"            checked                              class="choice-control ">
+          <span aria-hidden="true" class="radio-circle"></span>
+      </span>
+  <span class="choice-text">
+    English      </span>
+</label>
+                          <label for="register-language-malay"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-language-malay" type="radio" value="malay"
+      name="exam_language"                                          class="choice-control ">
+          <span aria-hidden="true" class="radio-circle"></span>
+      </span>
+  <span class="choice-text">
+    Bahasa Melayu      </span>
+</label>
+                      </div>
+        </fieldset>
+      </fieldset>
+
+      <fieldset class="register-section flex flex-col gap-6 pt-8 border-t border-tone-300">
+        <legend class="register-section-title font-semibold text-lg color-strong float-left w-full">Your details</legend>
+                  <div class="field">
+  <label id="register-name-label" for="register-name" class="field-label">
+    Full Name          <span class="field-required">Required</span>
+      </label>
+      <input id="register-name" type="text" value=""
+            name="full_name"            autocomplete="name"                  required                  aria-describedby="register-name-help"            class="field-control field-input">
+        <p id="register-name-help" class="field-help">
+      As shown on your IC or passport. This name appears on your certificate.    </p>
+    </div>
+                  <div class="field">
+  <label id="register-nationality-label" for="register-nationality" class="field-label">
+    Nationality          <span class="field-required">Required</span>
+      </label>
+      <div class="field-select-wrapper">
+      <select id="register-nationality"
+        name="nationality"        required                                class="field-control field-select">
+                  <option value="malaysian" selected>
+            Malaysian          </option>
+                  <option value="other" >
+            Other          </option>
+              </select>
+      <span aria-hidden="true" class="field-select-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="field-icon"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>      </span>
+    </div>
+      </div>
+                  <div class="field">
+  <label id="register-identity-label" for="register-identity" class="field-label">
+    IC or Passport Number          <span class="field-required">Required</span>
+      </label>
+      <input id="register-identity" type="text" value=""
+            name="identity_number"                              required                  aria-describedby="register-identity-help"            class="field-control field-input">
+        <p id="register-identity-help" class="field-help">
+      Bring the same document on exam day.    </p>
+    </div>
+                  <div class="field">
+  <label id="register-email-label" for="register-email" class="field-label">
+    Email          <span class="field-required">Required</span>
+      </label>
+      <input id="register-email" type="email" value=""
+            name="email"            autocomplete="email"                  required                  aria-describedby="register-email-help"            class="field-control field-input">
+        <p id="register-email-help" class="field-help">
+      We send your confirmation and joining details here.    </p>
+    </div>
+                <div class="field input-group min-w-0">
+  <label for="register-phone" class="field-label">
+    Mobile Number    <span class="field-required">Required</span>  </label>
+  <div data-disabled="false" data-readonly="false"
+        class="input-group-outline field-control flex items-center gap-0.5 min-w-0 h-11 px-4 py-px      focus-within:border-blue-600 focus-within:ring-2 focus-within:ring-blue-600/40
+      data-[disabled=true]:border-tone-200 data-[disabled=true]:bg-tone-100 data-[readonly=true]:bg-tone-100">
+              <span id="register-phone-before" class="input-group-text shrink-0 text-sm color-muted">+60</span>
+        <input id="register-phone" type="text" value=""
+      name="phone"      placeholder="12 345 6789"      inputmode="tel"                  required      aria-describedby="register-phone-before"            class="input-group-control flex-1 min-w-0 w-full h-10 font-normal border-0 bg-transparent color-strong
+        placeholder:color-muted focus:outline-none disabled:color-muted disabled:cursor-not-allowed">
+              </div>
+    </div>
+                  <div class="field">
+  <label id="register-job-title-label" for="register-job-title" class="field-label">
+    Job Title          <span class="field-required">Required</span>
+      </label>
+      <input id="register-job-title" type="text" value=""
+            name="job_title"            autocomplete="organization-title"                  required                              class="field-control field-input">
+      </div>
+                  <div class="field">
+  <label id="register-organisation-label" for="register-organisation" class="field-label">
+    Organisation      </label>
+      <input id="register-organisation" type="text" value=""
+            name="organisation"            autocomplete="organization"                                    aria-describedby="register-organisation-help"            class="field-control field-input">
+        <p id="register-organisation-help" class="field-help">
+      Leave blank if you are a student or registering on your own.    </p>
+    </div>
+                  <div class="field">
+  <label id="register-sector-label" for="register-sector" class="field-label">
+    Profession          <span class="field-required">Required</span>
+      </label>
+      <div class="field-select-wrapper">
+      <select id="register-sector"
+        name="sector"        required                                class="field-control field-select">
+                  <option value="" selected>
+            Select your profession          </option>
+                  <option value="Business leaders and executives" >
+            Business leaders and executives          </option>
+                  <option value="ESG and sustainability professionals" >
+            ESG and sustainability professionals          </option>
+                  <option value="Consultants and corporate professionals" >
+            Consultants and corporate professionals          </option>
+                  <option value="Finance, real estate and construction professionals" >
+            Finance, real estate and construction professionals          </option>
+                  <option value="Academics, students and graduates" >
+            Academics, students and graduates          </option>
+                  <option value="Anyone building ESG expertise" >
+            Anyone building ESG expertise          </option>
+              </select>
+      <span aria-hidden="true" class="field-select-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="field-icon"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>      </span>
+    </div>
+      </div>
+              </fieldset>
+
+      <fieldset class="register-section flex flex-col gap-6 pt-8 border-t border-tone-300">
+        <legend class="register-section-title font-semibold text-lg color-strong float-left w-full">Payment</legend>
+
+        <fieldset class="field">
+          <legend class="field-label">Who Is Paying?</legend>
+          <div class="flex flex-wrap gap-x-6 gap-y-3">
+                          <label for="register-payer-self"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-payer-self" type="radio" value="self"
+      name="payer"            checked                              class="choice-control ">
+          <span aria-hidden="true" class="radio-circle"></span>
+      </span>
+  <span class="choice-text">
+    Myself      </span>
+</label>
+                          <label for="register-payer-employer"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-payer-employer" type="radio" value="employer"
+      name="payer"                                          class="choice-control ">
+          <span aria-hidden="true" class="radio-circle"></span>
+      </span>
+  <span class="choice-text">
+    My employer      </span>
+</label>
+                      </div>
+        </fieldset>
+
+        <div class="register-billing flex flex-col gap-6 p-5 rounded-lg bg-tone-100">
+          <div>
+            <h2 class="register-billing-title font-medium text-base color-strong">Employer billing</h2>
+            <p class="register-billing-description mt-1 text-sm color-default">
+              Fill this in only if your employer is paying. We will send an invoice instead of taking payment now.
+            </p>
+          </div>
+          <label for="register-hrd-corp"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-hrd-corp" type="checkbox" value="on"
+      name="hrd_corp"                                          class="choice-control ">
+          <span aria-hidden="true" class="checkbox-box">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="choice-icon"><path d="M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z"/></svg>      </span>
+      </span>
+  <span class="choice-text">
+    We are claiming through HRD Corp claimable (programme no. 10001752441).      </span>
+</label>
+                      <div class="field">
+  <label id="register-company-label" for="register-company" class="field-label">
+    Company Name      </label>
+      <input id="register-company" type="text" value=""
+            name="company_name"            autocomplete="organization"                                                class="field-control field-input">
+      </div>
+                      <div class="field">
+  <label id="register-company-number-label" for="register-company-number" class="field-label">
+    Company Registration Number      </label>
+      <input id="register-company-number" type="text" value=""
+            name="company_number"                                                            class="field-control field-input">
+      </div>
+                      <div class="field">
+  <label id="register-billing-address-label" for="register-billing-address" class="field-label">
+    Billing Address      </label>
+      <textarea id="register-billing-address" rows="3" style="--field-rows: 3;"
+      name="billing_address"                                                      class="field-control field-textarea min-h-[calc(var(--field-rows)*1lh+var(--spacing)*6+2px)] field-sizing-content"></textarea>
+          </div>
+                      <div class="field">
+  <label id="register-billing-name-label" for="register-billing-name" class="field-label">
+    Billing Contact Name      </label>
+      <input id="register-billing-name" type="text" value=""
+            name="billing_name"                                                            class="field-control field-input">
+      </div>
+                      <div class="field">
+  <label id="register-billing-email-label" for="register-billing-email" class="field-label">
+    Billing Contact Email      </label>
+      <input id="register-billing-email" type="email" value=""
+            name="billing_email"                                                aria-describedby="register-billing-email-help"            class="field-control field-input">
+        <p id="register-billing-email-help" class="field-help">
+      We send the invoice to this address.    </p>
+    </div>
+                  </div>
+      </fieldset>
+
+      <fieldset class="register-section flex flex-col gap-6 pt-8 border-t border-tone-300">
+        <legend class="register-section-title font-semibold text-lg color-strong float-left w-full">Anything else</legend>
+                  <div class="field">
+  <label id="register-dietary-label" for="register-dietary" class="field-label">
+    Dietary Requirements      </label>
+      <div class="field-select-wrapper">
+      <select id="register-dietary"
+        name="dietary"                                        class="field-control field-select">
+                  <option value="none" >
+            None          </option>
+                  <option value="vegetarian" >
+            Vegetarian          </option>
+                  <option value="vegan" >
+            Vegan          </option>
+                  <option value="other" >
+            Other (tell us below)          </option>
+              </select>
+      <span aria-hidden="true" class="field-select-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="field-icon"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>      </span>
+    </div>
+      </div>
+                  <div class="field">
+  <label id="register-notes-label" for="register-notes" class="field-label">
+    Access or Dietary Notes      </label>
+      <textarea id="register-notes" rows="2" style="--field-rows: 2;"
+      name="notes"                                          aria-describedby="register-notes-help"            class="field-control field-textarea min-h-[calc(var(--field-rows)*1lh+var(--spacing)*6+2px)] field-sizing-content"></textarea>
+            <p id="register-notes-help" class="field-help">
+      Tell us about allergies, mobility needs, or anything else we should prepare for.    </p>
+    </div>
+                  <div class="field">
+  <label id="register-promo-label" for="register-promo" class="field-label">
+    Promo Code      </label>
+      <input id="register-promo" type="text" value=""
+            name="promo_code"                                                            class="field-control field-input">
+      </div>
+              </fieldset>
+
+      <div class="register-actions flex flex-col items-start gap-6 pt-8 border-t border-tone-300">
+        <div class="flex flex-col items-start gap-3">
+                      <label for="register-terms"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-terms" type="checkbox" value="on"
+      name="terms"                        required                  class="choice-control ">
+          <span aria-hidden="true" class="checkbox-box">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="choice-icon"><path d="M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z"/></svg>      </span>
+      </span>
+  <span class="choice-text">
+    I agree to the terms and conditions and privacy notice.          <span class="field-required">Required</span>
+      </span>
+</label>
+                      <label for="register-updates"
+  class="choice-label">
+  <span class="choice-wrapper">
+    <input id="register-updates" type="checkbox" value="on"
+      name="updates"                                          class="choice-control ">
+          <span aria-hidden="true" class="checkbox-box">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="choice-icon"><path d="M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z"/></svg>      </span>
+      </span>
+  <span class="choice-text">
+    Email me about future ESGCP programmes.      </span>
+</label>
+                  </div>
+        <button type="submit" class="button button-large button-secondary button-pill w-full sm:w-auto"
+              >
+    <span class="button-label">Continue to Payment</span>
+    </button>
+      </div>
+    </form>
+  </div>
+</div>
+    </main>
+  </body>
+</html>
